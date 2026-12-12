@@ -1,0 +1,6 @@
+apiVersion: v2
+name: velluno-ui
+description: Velluno customer-facing web shop (landing page)
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
